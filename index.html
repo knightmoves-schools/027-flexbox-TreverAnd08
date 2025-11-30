@@ -1,25 +1,28 @@
 <html>
-
 <head>
     <title>Flexbox</title>
     <style>
+        .row {
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            align-items: center;
+        }
 
         .item {
             padding: 5px;
             margin: 5px;
             width: 50px;
             text-align: center;
-            border-style: solid;
+            border: 1px solid black;
         }
     </style>
 </head>
-
 <body>
     <div class="row">
         <div class="item">first</div>
         <div class="item">second</div>
-        <div class="item">thrid</div>
+        <div class="item">third</div>
     </div>
 </body>
-
 </html>
